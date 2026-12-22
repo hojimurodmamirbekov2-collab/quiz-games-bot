@@ -1,0 +1,11 @@
+{
+  "name": "pro-plus-quiz-games-bot",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node --experimental-strip-types bot.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3"
+  }
+}
